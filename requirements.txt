@@ -1,0 +1,8 @@
+numpy
+torch
+transformers<4.47.0
+faiss-cpu
+pillow
+matplotlib
+tqdm
+accelerate
