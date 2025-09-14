@@ -33,11 +33,11 @@ For both retrieval modes, I used the same target image (a color wheel of Vocaloi
 
 For Text-to-Image Retrieval, I used the query: `rainbow, color wheel, colorful, color circle`, and the target image ranked at #79.
 This ranking is quite low, with many less relevant images ranked higher, causing me to miss the target image initially.  
-<img src="https://github.com/user-attachments/assets/c87d072a-06bd-433f-bd49-77851faa7303" alt="Text-to-Image Retrieval Results" width="450px" height="477px"/>
+<img src="https://github.com/user-attachments/assets/dfe6ea70-b76f-4b32-af61-acecc86a6192" alt="Text-to-Image Retrieval Results" width="450px" height="477px"/>
 
 For Image+Text Retrieval, I used the query: `Find a picture that also a color wheel`, along with another picture of a color wheel of Vocaloid characters.
 In this case, the target image ranked at #12, which is better but still not ideal, as many less relevant images were ranked higher.  
-<img src="https://github.com/user-attachments/assets/84ea96fb-de84-4b6f-88d9-f74263acdaa2" alt="Image+Text Retrieval Results" width="450px" height="394px"/>
+<img src="https://github.com/user-attachments/assets/80e902ad-0703-412a-b7ec-b8f8676eb250" alt="Image+Text Retrieval Results" width="450px" height="394px"/>
 
 ## Acknowledgment
 This demo was inspired by [bd4sur/meme-search](https://github.com/bd4sur/meme-search).
